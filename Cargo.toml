@@ -1,5 +1,5 @@
 [package]
-name = "reqwest"
+name = "reqwest_no_tls"
 version = "0.12.24"
 description = "higher level HTTP client library"
 keywords = ["http", "request", "client"]
